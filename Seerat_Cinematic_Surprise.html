@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Seerat Noor ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+
+:root {
+  --pink: #ed7199;
+  --dark: #843c5c;
+  --cream: #fff8f4;
+  --light: #ffe8ee;
+  --text: #503541;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg,#fff8f4,#ffeaf1,#fff1e9);
+  overflow-x: hidden;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.screen {
+  min-height: 100vh;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+  position: relative;
+}
+
+.screen.active { display: flex; }
+
+.container {
+  width: min(750px,100%);
+  padding: 35px 25px;
+  text-align: center;
+  background: #ffffffd9;
+  border: 1px solid white;
+  border-radius: 28px;
+  box-shadow: 0 20px 65px #ad52601b;
+  position: relative;
+  z-index: 2;
+}
+
+h1,h2 {
+  font-family: 'Playfair Display',serif;
+}
+
+h1 { font-size: clamp(2.5rem,7vw,4.5rem); }
+h2 { font-size: clamp(2rem,5vw,3rem); }
+
+p {
+  line-height: 1.8;
+  color: #806575;
+}
+
+button.primary {
+  padding: 14px 28px;
+  background: linear-gradient(135deg,#fa92b3,#e65b8b);
+  color: white;
+  border-radius: 30px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px #ed719944;
+  transition: .3s;
+}
+
+button.primary:hover {
+  transform: translateY(-3px);
+}
+
+button.secondary {
+  padding: 13px 25px;
+  background: white;
+  color: var(--dark);
+  border: 1px solid #f5bfd0;
+  border-radius: 30px;
+  font-weight: 700;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 9px 17px;
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.big-emoji {
+  font-size: 65px;
+  display: block;
+  margin: 20px;
+}
+
+.heart {
+  color: #ec6795;
+  font-size: 40px;
+  animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+  50% { transform: scale(1.25); }
+}
+
+/* Envelope */
+
+.envelope {
+  width: 230px;
+  height: 150px;
+  background: #f3a4bd;
+  margin: 35px auto;
+  position: relative;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 15px 30px #b75e7b30;
+}
+
+.envelope:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 115px solid transparent;
+  border-right: 115px solid transparent;
+  border-top: 90px solid #e982a5;
+  transform-origin: top;
+  transition: transform .8s;
+  z-index: 3;
+}
+
+.envelope.open:before {
+  transform: rotateX(180deg);
+}
+
+.envelope:after {
+  content: "❤️";
+  position: absolute;
+  font-size: 40px;
+  top: 52px;
+  left: 95px;
+  z-index: 2;
+}
+
+.letter-paper {
+  background: #fffdf9;
+  padding: 25px;
+  width: 190px;
+  height: 115px;
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  transition: .9s;
+  border-radius: 8px;
+  font-family: 'Playfair Display',serif;
+  font-size: 16px;
+}
+
+.envelope.open .letter-paper {
+  transform: translateY(-115px);
+}
+
+/* Roses */
+
+#roseLayer {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.rose {
+  position: absolute;
+  bottom: -100px;
+  font-size: 45px;
+  animation: roseFly 2.8s ease-out forwards;
+}
+
+@keyframes roseFly {
+  0% {
+    transform: translateY(0) scale(.3) rotate(0deg);
+    opacity: 0;
+  }
+  35% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) scale(3) rotate(160deg);
+    opacity: 0;
+  }
+}
+
+/* Memory book */
+
+.book {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 30px auto;
+  max-width: 650px;
+  perspective: 1000px;
+}
+
+.book-page {
+  background: #fffaf1;
+  border: 2px solid #e8c6b2;
+  padding: 15px;
+  border-radius: 8px 18px 18px 8px;
+  box-shadow: 0 10px 25px #9d68731c;
+}
+
+.book-page:nth-child(2) {
+  border-radius: 18px 8px 8px 18px;
+}
+
+.photo-card {
+  margin-bottom: 18px;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  background: #ffe5ed;
+  border: 5px solid white;
+  box-shadow: 0 4px 12px #00000012;
+}
+
+.photo-card input[type=text] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px dashed #df9cb2;
+  background: transparent;
+  text-align: center;
+  padding: 9px 2px;
+  font-family: 'Playfair Display',serif;
+  color: var(--dark);
+  font-size: 14px;
+  outline: none;
+}
+
+.upload {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 9px;
+  border-radius: 10px;
+  background: #ffe8ef;
+  color: var(--dark);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.upload input { width: 100%; font-size: 11px; }
+
+/* Eye message */
+
+.poem {
+  font-family: 'Playfair Display',serif;
+  font-size: clamp(23px,5vw,34px);
+  line-height: 1.7;
+  color: #a34d70;
+  margin: 35px 0;
+  min-height: 160px;
+}
+
+/* Final question */
+
+.answers {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  position: relative;
+  min-height: 80px;
+}
+
+#noBtn {
+  background: white;
+  border: 1px solid #efb6c9;
+  color: #a34d70;
+  border-radius: 30px;
+  padding: 14px 25px;
+  font-weight: bold;
+  position: relative;
+  transition: left .18s,top .18s;
+  z-index: 4;
+}
+
+#yesBtn {
+  position: relative;
+  z-index: 5;
+}
+
+/* Confetti */
+
+.confetti {
+  position: fixed;
+  top: -30px;
+  z-index: 50;
+  animation: fall 3s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:520px) {
+  .container { padding: 28px 16px; }
+  .book { gap: 8px; }
+  .book-page { padding: 8px; }
+  .photo-card input[type=text] { font-size: 11px; }
+  .answers { gap: 12px; }
+}
+
+.screen-arrive { animation: cinematicArrive .85s cubic-bezier(.2,.75,.2,1) both; }
+@keyframes cinematicArrive { from { opacity:0; transform:translateY(22px) scale(.975); filter:blur(5px); } to { opacity:1; transform:translateY(0) scale(1); filter:blur(0); } }
+/* CINEMATIC OPTION C UPGRADE */
+:root {
+  --gold: #d8ad75;
+  --wine: #210f1b;
+  --rose-gold: #c98b86;
+}
+body {
+  background:
+    radial-gradient(circle at 12% 12%, #fff 0, transparent 28%),
+    radial-gradient(circle at 88% 82%, #f6c8d6 0, transparent 30%),
+    linear-gradient(135deg,#fff9f5,#ffe9f0 48%,#f8e7df);
+  background-attachment: fixed;
+}
+.screen { isolation: isolate; overflow: hidden; }
+.screen::before, .screen::after {
+  content: "✦";
+  position: absolute;
+  color: #e9b7c8;
+  opacity: .35;
+  font-size: 28px;
+  animation: driftSparkle 8s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+.screen::before { top: 12%; left: 8%; }
+.screen::after { content: "✧"; right: 9%; bottom: 13%; animation-delay: -3s; }
+@keyframes driftSparkle {
+  0%,100% { transform: translateY(0) rotate(0); opacity:.2; }
+  50% { transform: translateY(-22px) rotate(35deg); opacity:.7; }
+}
+.container {
+  backdrop-filter: blur(14px);
+  background: linear-gradient(145deg,#ffffffed,#fff8f5e8);
+  border: 1px solid #ffffff;
+  box-shadow: 0 24px 80px #8f49601f, inset 0 1px 0 #ffffff;
+  animation: softAppear .8s ease both;
+}
+@keyframes softAppear {
+  from { opacity:0; transform:translateY(18px) scale(.985); }
+  to { opacity:1; transform:translateY(0) scale(1); }
+}
+.eyebrow { box-shadow: inset 0 0 0 1px #f6cbd8; }
+button.primary { letter-spacing:.2px; }
+button.primary:focus-visible, button.secondary:focus-visible, #noBtn:focus-visible {
+  outline: 3px solid #d9a1b5; outline-offset: 4px;
+}
+/* More dimensional envelope */
+.envelope {
+  background: linear-gradient(145deg,#f7b2c7,#df789d);
+  box-shadow: 0 22px 45px #a14d7138, inset 0 2px 8px #ffffff55;
+  transform: perspective(700px) rotateX(2deg);
+  transition: transform .35s, box-shadow .35s;
+}
+.envelope:hover { transform: perspective(700px) rotateX(0) translateY(-5px); box-shadow:0 28px 55px #a14d7145; }
+.envelope:after { filter: drop-shadow(0 3px 4px #a34d7060); }
+/* Memory book: tactile pages and a subtle 3D spread */
+.book {
+  transform-style:preserve-3d;
+  perspective:1400px;
+  gap:0;
+  filter:drop-shadow(0 18px 18px #80505a20);
+}
+.book-page {
+  position:relative;
+  transform-style:preserve-3d;
+  background:linear-gradient(100deg,#fff8e9,#fffdf7 45%,#f9eddf);
+  border-color:#dfc3a7;
+  min-width:0;
+  transition:transform .7s cubic-bezier(.2,.75,.2,1), box-shadow .7s;
+}
+.book-page:first-child {
+  transform:rotateY(2deg);
+  transform-origin:right center;
+  box-shadow:inset -12px 0 18px #9a715012, 0 12px 24px #80505a18;
+}
+.book-page:nth-child(2) {
+  transform:rotateY(-2deg);
+  transform-origin:left center;
+  box-shadow:inset 12px 0 18px #9a715012, 0 12px 24px #80505a18;
+}
+.book-page:hover:first-child { transform:rotateY(5deg) translateY(-3px); }
+.book-page:hover:nth-child(2) { transform:rotateY(-5deg) translateY(-3px); }
+.book-page::after {
+  content:"";
+  position:absolute;top:0;bottom:0;width:8px;pointer-events:none;opacity:.45;
+}
+.book-page:first-child::after {right:0;background:linear-gradient(90deg,transparent,#b88c6c35);}
+.book-page:nth-child(2)::after {left:0;background:linear-gradient(90deg,#b88c6c35,transparent);}
+.photo-card img { border:6px solid #fff; border-radius:5px; transition:transform .35s,box-shadow .35s; }
+.photo-card img:hover { transform:scale(1.025) rotate(-1deg); box-shadow:0 12px 25px #5c34452b; }
+/* Dreamy eye-message scene */
+#screen4 {
+  background:
+    radial-gradient(ellipse at 50% 45%,#fff8f2 0,#f9dce7 42%,#f0b7cc 100%);
+}
+#screen4 .container { background:#fffaf2e8; }
+.poem { text-shadow:0 5px 24px #c77b9b24; }
+/* Cinematic final question and ending */
+#screen5, #screen6 {
+  color:#f8e8df;
+  background:
+    radial-gradient(ellipse at 50% 15%,#623044 0,transparent 48%),
+    radial-gradient(circle at 85% 85%,#68402e 0,transparent 28%),
+    linear-gradient(145deg,#100b12,#24121e 55%,#120d13);
+}
+#screen5 .container, #screen6 .container {
+  color:#f8e8df;
+  background:linear-gradient(145deg,#291722f2,#130e16f5);
+  border:1px solid #c99b765e;
+  box-shadow:0 25px 90px #0008,inset 0 1px 0 #f5d9b51c;
+}
+#screen5 h2, #screen6 h1, #screen6 h2 { color:#f4d7bd; }
+#screen5 p, #screen6 p { color:#d8b8b5; }
+#screen5 .eyebrow, #screen6 .eyebrow {
+  color:#e9c69d;background:#4b2938;border:1px solid #b9876b66;
+}
+#screen5 .big-emoji, #screen6 .big-emoji { filter:drop-shadow(0 0 18px #d49b8266); }
+#screen5 button.primary, #screen6 button.secondary {
+  background:linear-gradient(135deg,#f0d0a8,#b87d62);
+  color:#24131a; box-shadow:0 8px 28px #bd89614d;
+}
+#noBtn { background:#2a1b26;color:#f0d4d2;border-color:#a66f7b; }
+#screen6 .heart { color:#d9a477; filter:drop-shadow(0 0 15px #d9a477); }
+/* User-initiated music control */
+#musicToggle {
+  position:fixed;right:18px;top:18px;z-index:100;
+  border:1px solid #e8b8c9;background:#fffaf2eF;color:#86445f;
+  border-radius:999px;padding:11px 16px;font-weight:700;
+  box-shadow:0 8px 25px #69354a24;backdrop-filter:blur(12px);
+  transition:transform .2s,background .2s;
+}
+#musicToggle:hover { transform:translateY(-2px);background:#fff; }
+#musicToggle.playing { background:#2a1722;color:#f0d4b2;border-color:#c99b76; }
+#petalLayer { position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1; }
+.ambient-petal {
+  position:absolute;top:-40px;opacity:.5;
+  animation:petalFall linear infinite;
+  filter:drop-shadow(0 3px 4px #b55d7920);
+}
+@keyframes petalFall {
+  0% { transform:translate3d(0,-5vh,0) rotate(0deg); }
+  100% { transform:translate3d(80px,110vh,0) rotate(420deg); }
+}
+@media(max-width:520px) {
+  #musicToggle { top:10px;right:10px;padding:9px 12px;font-size:12px; }
+  .book-page:first-child,.book-page:nth-child(2) { transform:none; }
+  .book-page:hover:first-child,.book-page:hover:nth-child(2) { transform:translateY(-2px); }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important; }
+}
+
+</style>
+</head>
+
+<body>
+
+<button id="musicToggle" type="button" aria-pressed="false" onclick="toggleMusic()">♫ Play Music</button>
+<div id="petalLayer" aria-hidden="true"></div>
+<div id="roseLayer"></div>
+
+<!-- SCREEN 1: WELCOME -->
+
+<section class="screen active" id="screen1">
+<div class="container">
+
+  <span class="eyebrow">A SPECIAL SURPRISE</span>
+
+  <span class="big-emoji">🧸💌</span>
+
+  <h1>Hey Seerat Noor!</h1>
+
+  <p>
+    Someone has prepared a little surprise for you.
+    <br>
+    Warning: excessive smiling may occur.
+  </p>
+
+  <button class="primary" onclick="showScreen(2)">
+    Open your surprise ❤️
+  </button>
+
+  <p><small>Made with love and a little bit of craziness.</small></p>
+  <p><small>Tip: tap the music button whenever you want a little soundtrack. 🎶</small></p>
+
+</div>
+</section>
+
+
+<!-- SCREEN 2: LETTER -->
+
+<section class="screen" id="screen2">
+<div class="container">
+
+  <span class="eyebrow">A LETTER FOR YOU</span>
+
+  <h2>Something special...</h2>
+
+  <p>There's a little letter waiting for you.</p>
+
+  <div class="envelope" id="envelope" onclick="openLetter()">
+    <div class="letter-paper">
+      For someone special...
+      <br><br>
+      ❤️
+    </div>
+  </div>
+
+  <p id="letterHint">Tap the envelope to open it!</p>
+
+  <div id="letterMessage" style="display:none">
+    <h2>Surprise! 🌹</h2>
+    <p>
+      Just wanted to remind you that you make
+      my world a little more beautiful.
+      And yes, you're stuck with me. 😂❤️
+    </p>
+
+    <button class="primary" onclick="showScreen(3)">
+      Continue to our memories →
+    </button>
+  </div>
+
+</div>
+</section>
+
+
+<!-- SCREEN 3: MEMORY BOOK -->
+
+<section class="screen" id="screen3">
+<div class="container">
+
+  <span class="eyebrow">OUR LITTLE WORLD</span>
+
+  <h2>Our Memory Book 📖</h2>
+
+  <p>
+    Four little moments, one special person.
+    <br>
+    Upload your favourite pictures and add your own captions.
+  </p>
+
+  <div class="book">
+
+    <!-- LEFT PAGE -->
+
+    <div class="book-page">
+
+      <h3>Chapter One 💗</h3>
+
+      <div class="photo-card">
+        <img id="photo1" alt="Memory 1"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='220'%3E%3Crect width='100%25' height='100%25' fill='%23ffe1eb'/%3E%3Ctext x='50%25' y='50%25' font-size='25' text-anchor='middle' dominant-baseline='middle' fill='%23b75e7b'%3EPhoto 1%3C/text%3E%3C/svg%3E">
+
+        <label class="upload">
+          Choose Photo 1
+          <input type="file" accept="image/*"
+          onchange="uploadPhoto(event,1)">
+        </label>
+
+        <input type="text" value="One of my favourite moments ❤️"
+        aria-label="Caption for photo 1">
+      </div>
+
+      <div class="photo-card">
+        <img id="photo2" alt="Memory 2"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='220'%3E%3Crect width='100%25' height='100%25' fill='%23ffe1eb'/%3E%3Ctext x='50%25' y='50%25' font-size='25' text-anchor='middle' dominant-baseline='middle' fill='%23b75e7b'%3EPhoto 2%3C/text%3E%3C/svg%3E">
+
+        <label class="upload">
+          Choose Photo 2
+          <input type="file" accept="image/*"
+          onchange="uploadPhoto(event,2)">
+        </label>
+
+        <input type="text" value="This smile never gets old 🥹"
+        aria-label="Caption for photo 2">
+      </div>
+
+    </div>
+
+    <!-- RIGHT PAGE -->
+
+    <div class="book-page">
+
+      <h3>Chapter Two 🌷</h3>
+
+      <div class="photo-card">
+        <img id="photo3" alt="Memory 3"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='220'%3E%3Crect width='100%25' height='100%25' fill='%23ffe1eb'/%3E%3Ctext x='50%25' y='50%25' font-size='25' text-anchor='middle' dominant-baseline='middle' fill='%23b75e7b'%3EPhoto 3%3C/text%3E%3C/svg%3E">
+
+        <label class="upload">
+          Choose Photo 3
+          <input type="file" accept="image/*"
+          onchange="uploadPhoto(event,3)">
+        </label>
+
+        <input type="text" value="A memory worth keeping ✨"
+        aria-label="Caption for photo 3">
+      </div>
+
+      <div class="photo-card">
+        <img id="photo4" alt="Memory 4"
+        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='220'%3E%3Crect width='100%25' height='100%25' fill='%23ffe1eb'/%3E%3Ctext x='50%25' y='50%25' font-size='25' text-anchor='middle' dominant-baseline='middle' fill='%23b75e7b'%3EPhoto 4%3C/text%3E%3C/svg%3E">
+
+        <label class="upload">
+          Choose Photo 4
+          <input type="file" accept="image/*"
+          onchange="uploadPhoto(event,4)">
+        </label>
+
+        <input type="text" value="More memories with you, please 💗"
+        aria-label="Caption for photo 4">
+      </div>
+
+    </div>
+  </div>
+
+  <p><small>Our memories deserve their own little book. ❤️</small></p>
+
+  <button class="primary" onclick="showScreen(4)">
+    Turn the page →
+  </button>
+
+</div>
+</section>
+
+
+<!-- SCREEN 4: EYES MESSAGE -->
+
+<section class="screen" id="screen4">
+<div class="container">
+
+  <span class="eyebrow">A LITTLE CONFESSION</span>
+
+  <span class="big-emoji">👀✨</span>
+
+  <h2>Can I tell you something?</h2>
+
+  <div class="poem" id="poem"></div>
+
+  <p>Some views are simply impossible to forget.</p>
+
+  <button class="primary" onclick="showScreen(5)">
+    One more question... ❤️
+  </button>
+
+</div>
+</section>
+
+
+<!-- SCREEN 5: QUESTION -->
+
+<section class="screen" id="screen5">
+<div class="container">
+
+  <span class="eyebrow">VERY IMPORTANT QUESTION</span>
+
+  <span class="big-emoji">🥺💗</span>
+
+  <h2>Seerat, do you love me?</h2>
+
+  <p>Choose your answer very carefully. 👀</p>
+
+  <div class="answers" id="answers">
+
+    <button class="primary" id="yesBtn" onclick="celebrate()">
+      YESSS ❤️
+    </button>
+
+    <button id="noBtn">
+      NO 🙃
+    </button>
+
+  </div>
+
+  <p id="noMessage">
+    Psst... try clicking NO. 😂
+  </p>
+
+</div>
+</section>
+
+
+<!-- SCREEN 6: CELEBRATION -->
+
+<section class="screen" id="screen6">
+<div class="container">
+
+  <span class="eyebrow">MISSION ACCOMPLISHED</span>
+
+  <span class="big-emoji">🥳💖🌹</span>
+
+  <h1>YAYYYYY!</h1>
+
+  <h2>You made my day!</h2>
+
+  <p>
+    I hope you smiled as much as I did while making this.
+    <br><br>
+    Now come here, you owe me a hug.
+    This is an official website instruction. 😂
+  </p>
+
+  <div class="heart">♥</div>
+
+  <button class="secondary" onclick="location.reload()">
+    Replay our little surprise ↻
+  </button>
+
+</div>
+</section>
+
+
+<!-- PHOTO EXPORT EDITOR -->
+
+<section style="padding:30px 16px;text-align:center">
+<div class="container" style="margin:auto">
+
+  <span class="eyebrow">WEBSITE OWNER ONLY</span>
+
+  <h2>Prepare your surprise 🌷</h2>
+
+  <p>
+    Choose all four photos and customize their captions above.
+    Then download your personalized website.
+  </p>
+
+  <button class="primary" onclick="downloadWebsite()">
+    Download my personalized website 💗
+  </button>
+
+  <p><small>
+    Your selected photos will be embedded into the downloaded HTML file.
+    You can then upload that file to GitHub Pages.
+  </small></p>
+
+</div>
+</section>
+
+
+<script>
+
+
+/* ORIGINAL SOFT ROMANTIC INSTRUMENTAL
+   Synthesized in the browser so the website needs no external MP3.
+   Playback starts only after Seerat clicks the music button. */
+let musicContext = null;
+let musicTimer = null;
+let musicStep = 0;
+let musicPlaying = false;
+let masterMusicGain = null;
+
+const melody = [
+  [261.63, 329.63, 392.00, 329.63],
+  [220.00, 261.63, 329.63, 261.63],
+  [174.61, 220.00, 261.63, 220.00],
+  [196.00, 246.94, 293.66, 246.94]
+];
+
+function playSoftNote(frequency, startAt, duration, volume, waveType) {
+  const oscillator = musicContext.createOscillator();
+  const envelope = musicContext.createGain();
+  oscillator.type = waveType || "sine";
+  oscillator.frequency.setValueAtTime(frequency, startAt);
+  envelope.gain.setValueAtTime(0.0001, startAt);
+  envelope.gain.exponentialRampToValueAtTime(volume, startAt + 0.08);
+  envelope.gain.exponentialRampToValueAtTime(0.0001, startAt + duration);
+  oscillator.connect(envelope);
+  envelope.connect(masterMusicGain);
+  oscillator.start(startAt);
+  oscillator.stop(startAt + duration + 0.05);
+}
+
+function scheduleMusicStep() {
+  if (!musicPlaying || !musicContext) return;
+  const chord = melody[Math.floor(musicStep / 4) % melody.length];
+  const note = chord[musicStep % 4];
+  const now = musicContext.currentTime;
+  playSoftNote(note, now, 1.45, 0.10, "sine");
+  if (musicStep % 4 === 0) {
+    playSoftNote(chord[0] / 2, now, 2.1, 0.055, "triangle");
+    playSoftNote(chord[2] * 2, now + 0.04, 1.8, 0.018, "sine");
+  }
+  musicStep++;
+}
+
+async function toggleMusic() {
+  const button = document.getElementById("musicToggle");
+  try {
+    if (!musicContext) {
+      const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContextClass) {
+        alert("Your browser does not support background music. Please try a recent version of Chrome.");
+        return;
+      }
+      musicContext = new AudioContextClass();
+      masterMusicGain = musicContext.createGain();
+      masterMusicGain.gain.value = 0.62;
+      masterMusicGain.connect(musicContext.destination);
+    }
+
+    if (!musicPlaying) {
+      await musicContext.resume();
+      musicPlaying = true;
+      button.textContent = "♫ Pause Music";
+      button.classList.add("playing");
+      button.setAttribute("aria-pressed", "true");
+      scheduleMusicStep();
+      musicTimer = window.setInterval(scheduleMusicStep, 620);
+    } else {
+      musicPlaying = false;
+      window.clearInterval(musicTimer);
+      await musicContext.suspend();
+      button.textContent = "♫ Play Music";
+      button.classList.remove("playing");
+      button.setAttribute("aria-pressed", "false");
+    }
+  } catch (error) {
+    console.error("Music playback could not start:", error);
+    button.textContent = "♫ Play Music";
+    button.classList.remove("playing");
+    musicPlaying = false;
+  }
+}
+
+/* Gentle floating petals throughout the romantic opening. */
+(function createAmbientPetals() {
+  const layer = document.getElementById("petalLayer");
+  const petals = ["🌸", "✿", "❀", "♡"];
+  for (let i = 0; i < 17; i++) {
+    const petal = document.createElement("span");
+    petal.className = "ambient-petal";
+    petal.textContent = petals[i % petals.length];
+    petal.style.left = (Math.random() * 100) + "%";
+    petal.style.animationDuration = (11 + Math.random() * 13) + "s";
+    petal.style.animationDelay = (-Math.random() * 20) + "s";
+    petal.style.fontSize = (12 + Math.random() * 15) + "px";
+    layer.appendChild(petal);
+  }
+})();
+
+
+/* SCREEN NAVIGATION */
+
+function showScreen(number) {
+
+  document.querySelectorAll('.screen').forEach(screen => {
+    screen.classList.remove('active');
+  });
+
+  const nextScreen = document.getElementById('screen' + number);
+  nextScreen.classList.add('active');
+  nextScreen.querySelector('.container')?.classList.remove('screen-arrive');
+  void nextScreen.offsetWidth;
+  nextScreen.querySelector('.container')?.classList.add('screen-arrive');
+
+  window.scrollTo({top:0,behavior:'smooth'});
+
+  if(number === 4) startPoem();
+
+}
+
+
+/* FLYING ROSES */
+
+function openLetter() {
+
+  const envelope = document.getElementById('envelope');
+
+  if(envelope.classList.contains('open')) return;
+
+  envelope.classList.add('open');
+
+  document.getElementById('letterHint').textContent =
+    'Wait... something is coming! 🌹';
+
+  const layer = document.getElementById('roseLayer');
+
+  for(let i=0;i<45;i++) {
+
+    const rose = document.createElement('div');
+
+    rose.className = 'rose';
+
+    rose.textContent =
+      ['🌹','🌹','🌸','💗'][Math.floor(Math.random()*4)];
+
+    rose.style.left = Math.random()*100+'%';
+
+    rose.style.animationDelay = Math.random()*1.2+'s';
+
+    rose.style.fontSize = (25+Math.random()*55)+'px';
+
+    layer.appendChild(rose);
+
+    setTimeout(()=>rose.remove(),4500);
+
+  }
+
+  setTimeout(()=> {
+
+    document.getElementById('letterMessage').style.display='block';
+
+    document.getElementById('letterHint').style.display='none';
+
+  },1800);
+
+}
+
+
+/* PHOTO UPLOAD */
+
+function uploadPhoto(event,number) {
+
+  const file = event.target.files[0];
+
+  if(!file) return;
+
+  if(!file.type.startsWith('image/')) {
+    alert('Please choose an image file.');
+    return;
+  }
+
+  const reader = new FileReader();
+
+  reader.onload = function(e) {
+
+    document.getElementById('photo'+number).src = e.target.result;
+
+  };
+
+  reader.readAsDataURL(file);
+
+}
+
+
+/* POETIC MESSAGE */
+
+const message =
+"Will I ever get the chance to lose myself in your eyes, where even getting lost feels like finding my favourite place? ❤️";
+
+let poemStarted = false;
+
+function startPoem() {
+
+  if(poemStarted) return;
+
+  poemStarted = true;
+
+  const element = document.getElementById('poem');
+
+  let i = 0;
+
+  function type() {
+
+    if(i < message.length) {
+
+      element.textContent += message.charAt(i);
+
+      i++;
+
+      setTimeout(type,55);
+
+    }
+
+  }
+
+  type();
+
+}
+
+
+/* RUNAWAY NO BUTTON */
+
+const noBtn = document.getElementById('noBtn');
+
+const noMessages = [
+  "Too slow! 😂",
+  "Nice try! 🙈",
+  "Nope, catch me!",
+  "That option is unavailable, madam! 😭",
+  "Are you sure about that? 👀",
+  "You can't catch me! 💨"
+];
+
+let attempts = 0;
+
+function escapeButton() {
+
+  const rect = noBtn.getBoundingClientRect();
+
+  const margin = 15;
+
+  const maxX = Math.max(margin, window.innerWidth - rect.width - margin);
+
+  const maxY = Math.max(margin, window.innerHeight - rect.height - margin);
+
+  const x = margin + Math.random()*(maxX-margin);
+
+  const y = margin + Math.random()*(maxY-margin);
+
+  noBtn.style.position = 'fixed';
+
+  noBtn.style.left = x+'px';
+
+  noBtn.style.top = y+'px';
+
+  noBtn.style.zIndex = '100';
+
+  attempts++;
+
+  document.getElementById('noMessage').textContent =
+    noMessages[attempts % noMessages.length];
+
+}
+
+noBtn.addEventListener('pointerenter',escapeButton);
+
+noBtn.addEventListener('touchstart',function(e) {
+  e.preventDefault();
+  escapeButton();
+},{passive:false});
+
+noBtn.addEventListener('click',function(e) {
+  e.preventDefault();
+  escapeButton();
+});
+
+
+/* YES CELEBRATION */
+
+function celebrate() {
+
+  showScreen(6);
+
+  const symbols = ['💗','❤️','💕','🌹','✨','🎉','🥰'];
+
+  for(let i=0;i<90;i++) {
+
+    const item = document.createElement('div');
+
+    item.className = 'confetti';
+
+    item.textContent =
+      symbols[Math.floor(Math.random()*symbols.length)];
+
+    item.style.left = Math.random()*100+'vw';
+
+    item.style.animationDelay = Math.random()*2+'s';
+
+    item.style.fontSize = (15+Math.random()*25)+'px';
+
+    document.body.appendChild(item);
+
+    setTimeout(()=>item.remove(),5500);
+
+  }
+
+}
+
+
+/* EXPORT PERSONALIZED WEBSITE */
+
+async function downloadWebsite() {
+
+  const photos = [1,2,3,4].map(n => {
+    return document.getElementById('photo'+n).src;
+  });
+
+  const placeholders = photos.some(src =>
+    src.startsWith('data:image/svg+xml')
+  );
+
+  if(placeholders) {
+    alert('Please upload all four photos before downloading!');
+    return;
+  }
+
+  const clone = document.documentElement.cloneNode(true);
+
+  for(let n=1;n<=4;n++) {
+
+    const original = document.getElementById('photo'+n);
+
+    const copied = clone.querySelector('#photo'+n);
+
+    copied.setAttribute('src',original.src);
+
+    const originalCaption =
+      original.parentElement.querySelector('input[type=text]');
+
+    const copiedCaption =
+      copied.parentElement.querySelector('input[type=text]');
+
+    copiedCaption.setAttribute('value',originalCaption.value);
+
+  }
+
+  // Remove the owner-only upload section from the shared version.
+
+  const ownerSection = clone.querySelector('section[style*="padding:30px"]');
+
+  if(ownerSection) ownerSection.remove();
+
+  // Remove the upload controls from the shared memory book.
+
+  clone.querySelectorAll('.upload').forEach(el=>el.remove());
+
+  const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+
+  const blob = new Blob([html],{type:'text/html'});
+
+  const url = URL.createObjectURL(blob);
+
+  const link = document.createElement('a');
+
+  link.href = url;
+
+  link.download = 'Seerat-Surprise.html';
+
+  link.click();
+
+  URL.revokeObjectURL(url);
+
+  alert('Your personalized surprise is ready! ❤️');
+
+}
+
+</script>
+
+</body>
+</html>
